@@ -1,3 +1,2 @@
 pid,arrival_time,burst_time,priority
-P1,0,6,3
-P1,2,3,1
+P1,a,6,3
